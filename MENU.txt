@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>menu</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:white;
+}
+
+header{
+    background:red;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    font-size:36px;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+}
+
+.category{
+    margin-bottom:40px;
+}
+
+.category h2{
+    margin-bottom:15px;
+    color:#d62828;
+}
+
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:15px;
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.price{
+    color:#d62828;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.qr-section{
+    text-align:center;
+    margin:50px 0;
+}
+
+.qr-section img{
+    width:180px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🍔 FAST FOOD MENU</h1>
+    <p>Porosit online ose skano QR Code</p>
+</header>
+
+<div class="container">
+
+    <div class="category">
+        <h2>Burgera</h2>
+
+        <div class="menu-grid">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800" alt="">
+                <div class="card-content">
+                    <h3>Cheeseburger</h3>
+                    <p>Burger me djathë dhe salcë speciale.</p>
+                    <div class="price">3.50€</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=800" alt="">
+                <div class="card-content">
+                    <h3>Double Burger</h3>
+                    <p>Dy mishra, djathë dhe perime.</p>
+                    <div class="price">5.00€</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="category">
+        <h2>Pica</h2>
+
+        <div class="menu-grid">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800" alt="">
+                <div class="card-content">
+                    <h3>Pizza Margherita</h3>
+                    <div class="price">5.00€</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65?w=800" alt="">
+                <div class="card-content">
+                    <h3>Pizza Mix</h3>
+                    <div class="price">7.00€</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="category">
+        <h2>Pije</h2>
+
+        <div class="menu-grid">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?w=800" alt="">
+                <div class="card-content">
+                    <h3>Coca Cola</h3>
+                    <div class="price">1.50€</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1581006852262-e4307cf6283a?w=800" alt="">
+                <div class="card-content">
+                    <h3>Fanta</h3>
+                    <div class="price">1.50€</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="qr-section">
+        <h2>Skano për Menunë Online</h2>
+
+        <!-- Zëvendëso URL me website-in tënd -->
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://emriyt.github.io/menu/"
+alt="QR Code">
+
+</div>
+
+<footer>
+    📞 +383 43 xxx xxx
+</footer>
+
+</body>
+</html>
